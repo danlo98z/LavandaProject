@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/nav_item_one"
+        android:title="Explorar"
+        android:icon="@drawable/ic_boy_one"/>
+    <item android:id="@+id/nav_item_two"
+        android:title="Conexiones"
+        android:icon="@drawable/ic_girl_2"/>
+    <item android:id="@+id/nav_item_three"
+        android:title="Mi Perfil"
+        android:icon="@drawable/ic_bin_3"/>
+
+</menu>
